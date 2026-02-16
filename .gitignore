@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Xcode
+AIMonitor/AIMonitor.xcodeproj/xcuserdata/
+AIMonitor/AIMonitor.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+
+# Swift Package Manager
+AIMonitor/.build/
+AIMonitor/.swiftpm/
+
+# Claude Code
+.claude/

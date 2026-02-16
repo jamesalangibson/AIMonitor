@@ -1,0 +1,548 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001 /* AIMonitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000001; };
+		AA000002 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000002; };
+		AA000003 /* DailySummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000003; };
+		AA000004 /* ModelSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000004; };
+		AA000005 /* CurrentBalance.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000005; };
+		AA000006 /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000006; };
+		AA000007 /* Records.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000007; };
+		AA000008 /* Migrations.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000008; };
+		AA000009 /* AIProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000009; };
+		AA000010 /* ProviderRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000010; };
+		AA000011 /* VeniceProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000011; };
+		AA000012 /* VeniceAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000012; };
+		AA000013 /* VeniceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000013; };
+		AA000014 /* PollingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000014; };
+		AA000015 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000015; };
+		AA000016 /* DataAggregationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000016; };
+		AA000017 /* MenuBarContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000017; };
+		AA000018 /* BalanceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000018; };
+		AA000019 /* SpendChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000019; };
+		AA000020 /* ModelBreakdownChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000020; };
+		AA000021 /* TokenUsageChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000021; };
+		AA000022 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000022; };
+		AA000023 /* APIKeySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000023; };
+		AA000024 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000024; };
+		AA000025 /* ChartStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000025; };
+		AA000026 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB000026; };
+		AA000027 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = AD000001; };
+		AA000028 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000028; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AB000001 /* AIMonitorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIMonitorApp.swift; sourceTree = "<group>"; };
+		AB000002 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AB000003 /* DailySummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailySummary.swift; sourceTree = "<group>"; };
+		AB000004 /* ModelSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelSummary.swift; sourceTree = "<group>"; };
+		AB000005 /* CurrentBalance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentBalance.swift; sourceTree = "<group>"; };
+		AB000006 /* DatabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
+		AB000007 /* Records.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Records.swift; sourceTree = "<group>"; };
+		AB000008 /* Migrations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Migrations.swift; sourceTree = "<group>"; };
+		AB000009 /* AIProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIProvider.swift; sourceTree = "<group>"; };
+		AB000010 /* ProviderRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderRegistry.swift; sourceTree = "<group>"; };
+		AB000011 /* VeniceProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VeniceProvider.swift; sourceTree = "<group>"; };
+		AB000012 /* VeniceAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VeniceAPIClient.swift; sourceTree = "<group>"; };
+		AB000013 /* VeniceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VeniceModels.swift; sourceTree = "<group>"; };
+		AB000014 /* PollingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PollingService.swift; sourceTree = "<group>"; };
+		AB000015 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		AB000016 /* DataAggregationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataAggregationService.swift; sourceTree = "<group>"; };
+		AB000017 /* MenuBarContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarContentView.swift; sourceTree = "<group>"; };
+		AB000018 /* BalanceCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceCardView.swift; sourceTree = "<group>"; };
+		AB000019 /* SpendChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpendChartView.swift; sourceTree = "<group>"; };
+		AB000020 /* ModelBreakdownChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelBreakdownChart.swift; sourceTree = "<group>"; };
+		AB000021 /* TokenUsageChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenUsageChart.swift; sourceTree = "<group>"; };
+		AB000022 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AB000023 /* APIKeySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKeySettingsView.swift; sourceTree = "<group>"; };
+		AB000024 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		AB000025 /* ChartStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartStyles.swift; sourceTree = "<group>"; };
+		AB000026 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AB000027 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AB000028 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		AB000099 /* AIMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AIMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AC000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000027 /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AE000001 = {
+			isa = PBXGroup;
+			children = (
+				AE000002 /* src */,
+				AE000099 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AE000099 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AB000099 /* AIMonitor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AE000002 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				AE000003 /* App */,
+				AE000004 /* Models */,
+				AE000007 /* Providers */,
+				AE000009 /* Services */,
+				AE000010 /* Views */,
+				AE000014 /* Resources */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		AE000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AB000001 /* AIMonitorApp.swift */,
+				AB000002 /* AppState.swift */,
+				AB000028 /* AppConfig.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AE000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AE000005 /* Domain */,
+				AE000006 /* Database */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AE000005 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				AB000003 /* DailySummary.swift */,
+				AB000004 /* ModelSummary.swift */,
+				AB000005 /* CurrentBalance.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		AE000006 /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				AB000006 /* DatabaseManager.swift */,
+				AB000007 /* Records.swift */,
+				AB000008 /* Migrations.swift */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		AE000007 /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				AB000009 /* AIProvider.swift */,
+				AB000010 /* ProviderRegistry.swift */,
+				AE000008 /* Venice */,
+			);
+			path = Providers;
+			sourceTree = "<group>";
+		};
+		AE000008 /* Venice */ = {
+			isa = PBXGroup;
+			children = (
+				AB000011 /* VeniceProvider.swift */,
+				AB000012 /* VeniceAPIClient.swift */,
+				AB000013 /* VeniceModels.swift */,
+			);
+			path = Venice;
+			sourceTree = "<group>";
+		};
+		AE000009 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AB000014 /* PollingService.swift */,
+				AB000015 /* KeychainService.swift */,
+				AB000016 /* DataAggregationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AE000010 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AB000017 /* MenuBarContentView.swift */,
+				AE000011 /* Dashboard */,
+				AE000012 /* Settings */,
+				AE000013 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AE000011 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				AB000018 /* BalanceCardView.swift */,
+				AB000019 /* SpendChartView.swift */,
+				AB000020 /* ModelBreakdownChart.swift */,
+				AB000021 /* TokenUsageChart.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		AE000012 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AB000022 /* SettingsView.swift */,
+				AB000023 /* APIKeySettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AE000013 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AB000024 /* CardView.swift */,
+				AB000025 /* ChartStyles.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AE000014 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AB000026 /* Assets.xcassets */,
+				AB000027 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AF000001 /* AIMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AG000003 /* Build configuration list for PBXNativeTarget "AIMonitor" */;
+			buildPhases = (
+				AF000002 /* Sources */,
+				AC000001 /* Frameworks */,
+				AF000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIMonitor;
+			packageProductDependencies = (
+				AD000001 /* GRDB */,
+			);
+			productName = AIMonitor;
+			productReference = AB000099 /* AIMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF000099 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AF000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AG000001 /* Build configuration list for PBXProject "AIMonitor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AE000001;
+			packageReferences = (
+				AD000002 /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+			);
+			productRefGroup = AE000099 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF000001 /* AIMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AF000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000026 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AF000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001 /* AIMonitorApp.swift in Sources */,
+				AA000002 /* AppState.swift in Sources */,
+				AA000003 /* DailySummary.swift in Sources */,
+				AA000004 /* ModelSummary.swift in Sources */,
+				AA000005 /* CurrentBalance.swift in Sources */,
+				AA000006 /* DatabaseManager.swift in Sources */,
+				AA000007 /* Records.swift in Sources */,
+				AA000008 /* Migrations.swift in Sources */,
+				AA000009 /* AIProvider.swift in Sources */,
+				AA000010 /* ProviderRegistry.swift in Sources */,
+				AA000011 /* VeniceProvider.swift in Sources */,
+				AA000012 /* VeniceAPIClient.swift in Sources */,
+				AA000013 /* VeniceModels.swift in Sources */,
+				AA000014 /* PollingService.swift in Sources */,
+				AA000015 /* KeychainService.swift in Sources */,
+				AA000016 /* DataAggregationService.swift in Sources */,
+				AA000017 /* MenuBarContentView.swift in Sources */,
+				AA000018 /* BalanceCardView.swift in Sources */,
+				AA000019 /* SpendChartView.swift in Sources */,
+				AA000020 /* ModelBreakdownChart.swift in Sources */,
+				AA000021 /* TokenUsageChart.swift in Sources */,
+				AA000022 /* SettingsView.swift in Sources */,
+				AA000023 /* APIKeySettingsView.swift in Sources */,
+				AA000024 /* CardView.swift in Sources */,
+				AA000025 /* ChartStyles.swift in Sources */,
+				AA000028 /* AppConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AG000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AG000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AG000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = src/Resources/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aimonitor.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		AG000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = src/Resources/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aimonitor.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AG000001 /* Build configuration list for PBXProject "AIMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AG000010 /* Debug */,
+				AG000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AG000003 /* Build configuration list for PBXNativeTarget "AIMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AG000020 /* Debug */,
+				AG000021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AD000002 /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.24.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AD000001 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AD000002 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = AF000099 /* Project object */;
+}
