@@ -24,7 +24,7 @@ enum AppConfig {
 
     // MARK: - App Info
 
-    static let appVersion = "2026.02.15.1"
+    static let appVersion = "2026.02.15.2"
 
     // MARK: - UI
 

@@ -11,7 +11,7 @@ Built on a provider-agnostic architecture — Venice AI is the first supported p
 - **Daily spend chart** - line/area chart with hover detail, configurable time ranges (24h/7d/30d/90d)
 - **Model breakdown** - horizontal bar chart showing spend per model (top 6)
 - **Token usage** - stacked bar chart with input vs output token split
-- **Multi-account support** - manage multiple API keys with account filtering
+- **Multi-account support** - manage multiple API keys with account filtering, grouped by provider
 - **Background polling** - auto-refreshes data every 5 minutes
 - **Secure storage** - API keys stored in macOS Keychain, never on disk
 - **Provider-agnostic** - built on a protocol abstraction, easily extensible to new providers
@@ -19,24 +19,54 @@ Built on a provider-agnostic architecture — Venice AI is the first supported p
 ## Requirements
 
 - macOS 14+ (Sonoma)
-- Xcode 15+
+- Xcode 15+ (only needed if building from source)
 - An API key from a supported provider (e.g. [Venice AI](https://venice.ai))
 
-## Building
+## Getting Started
 
-Open the Xcode project and build:
+### Option 1: Pre-built app
 
-```bash
-cd AIMonitor
-open AIMonitor.xcodeproj
-```
+If someone has already built the app, you can copy `AIMonitor.app` to your `/Applications` folder and run it directly. On first launch, macOS may block it — right-click the app and select **Open** to bypass Gatekeeper.
 
-Or build from the command line:
+### Option 2: Build from source
 
-```bash
-cd AIMonitor
-xcodebuild -project AIMonitor.xcodeproj -scheme AIMonitor -configuration Debug build
-```
+1. Clone the repo:
+   ```bash
+   git clone git@github.com:jamesalangibson/AIMonitor.git
+   cd AIMonitor/AIMonitor
+   ```
+
+2. Build with Xcode CLI:
+   ```bash
+   xcodebuild -project AIMonitor.xcodeproj -scheme AIMonitor -configuration Debug build
+   ```
+
+3. Copy to Applications:
+   ```bash
+   cp -R ~/Library/Developer/Xcode/DerivedData/AIMonitor-*/Build/Products/Debug/AIMonitor.app /Applications/
+   ```
+
+4. Launch:
+   ```bash
+   open /Applications/AIMonitor.app
+   ```
+
+Or open `AIMonitor.xcodeproj` in Xcode and press **Cmd+R**.
+
+### First run
+
+1. Click the **AI** icon in your menu bar
+2. Click **Add API Key** (or go to Settings)
+3. Enter your provider API key
+4. Data will start populating after the first poll (up to 5 minutes, or click the refresh button)
+
+## Usage
+
+- **Left-click** the menu bar icon to open the dashboard
+- **Right-click** the menu bar icon to quit
+- Use the time range picker (24h / 7d / 30d / 90d) to adjust chart data
+- Switch between accounts in the sidebar, grouped by provider
+- Resize the window by dragging its edges
 
 ## Configuration
 
@@ -50,7 +80,7 @@ AIMonitor/
 ├── Package.swift
 └── src/
     ├── App/
-    │   ├── AIMonitorApp.swift            # @main, MenuBarExtra scene
+    │   ├── AIMonitorApp.swift            # @main, NSPanel-based menu bar app
     │   ├── AppState.swift                # @Observable central state
     │   └── AppConfig.swift               # Centralized configuration
     ├── Models/
@@ -74,7 +104,7 @@ AIMonitor/
     │   ├── KeychainService.swift         # macOS Keychain CRUD
     │   └── DataAggregationService.swift
     ├── Views/
-    │   ├── MenuBarContentView.swift      # Root popover view
+    │   ├── MenuBarContentView.swift      # Root view with sidebar
     │   ├── Dashboard/
     │   │   ├── BalanceCardView.swift
     │   │   ├── SpendChartView.swift

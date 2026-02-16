@@ -4,6 +4,17 @@ struct MenuBarContentView: View {
     @Environment(AppState.self) private var appState
     @State private var sidebarExpanded = true
 
+    private var accountsByProvider: [ProviderGroup] {
+        let grouped = Dictionary(grouping: appState.accounts) { $0.providerType }
+        return grouped.keys.sorted().map { type in
+            ProviderGroup(
+                providerType: type,
+                displayName: ProviderRegistry.shared.displayName(for: type),
+                accounts: grouped[type] ?? []
+            )
+        }
+    }
+
     private var contentWidth: CGFloat {
         appState.hasAccounts && !appState.showingSettings
             ? (sidebarExpanded ? AppConfig.popoverWidth : AppConfig.popoverWidth - AppConfig.sidebarWidth)
@@ -77,14 +88,26 @@ struct MenuBarContentView: View {
                         appState.loadData()
                     }
 
-                    ForEach(appState.accounts) { account in
-                        sidebarRow(
-                            label: account.displayName,
-                            icon: "server.rack",
-                            isSelected: appState.selectedAccountId == account.id
-                        ) {
-                            appState.selectedAccountId = account.id
-                            appState.loadData()
+                    ForEach(accountsByProvider, id: \.providerType) { group in
+                        // Provider section header
+                        Text(group.displayName)
+                            .font(.system(size: 10, weight: .semibold))
+                            .foregroundStyle(.tertiary)
+                            .textCase(.uppercase)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding(.horizontal, 8)
+                            .padding(.top, 10)
+                            .padding(.bottom, 2)
+
+                        ForEach(group.accounts) { account in
+                            sidebarRow(
+                                label: account.displayName,
+                                icon: "server.rack",
+                                isSelected: appState.selectedAccountId == account.id
+                            ) {
+                                appState.selectedAccountId = account.id
+                                appState.loadData()
+                            }
                         }
                     }
                 }
@@ -259,4 +282,10 @@ struct MenuBarContentView: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
+}
+
+private struct ProviderGroup {
+    let providerType: String
+    let displayName: String
+    let accounts: [ProviderAccount]
 }
